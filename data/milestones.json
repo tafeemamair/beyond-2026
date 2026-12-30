@@ -1,0 +1,72 @@
+[
+  {
+    "id": "emotion-detection-demo",
+    "date": "2026-08-26",
+    "title": "Exploring computer vision",
+    "project": "Emotion Detection",
+    "category": "Machine learning",
+    "summary": "Documented a facial-expression classification demo using TensorFlow and OpenCV, with a graphical interface and confidence scores.",
+    "lesson": "Make model output tangible through a usable interface; interpret expression predictions cautiously rather than treating them as proof of a person's feelings.",
+    "tags": ["Python", "TensorFlow", "OpenCV"],
+    "evidence": {
+      "label": "Demo documentation commit",
+      "url": "https://github.com/tafeemamair/Emotion_Detection/commit/8907e932bcd38e52502c2a9e0ddd50b9821bfe10"
+    }
+  },
+  {
+    "id": "campaigncrew-publication",
+    "date": "2026-12-02",
+    "title": "Multi-agent collaboration",
+    "project": "CampaignCrew AI",
+    "category": "AI agents",
+    "summary": "Published a sanitized visual-and-copy agent workflow for campaign planning, including a human approval step before export.",
+    "lesson": "Separate planning, generation and approval; make the boundary between demo fixtures and live inference explicit.",
+    "tags": ["Agents", "Next.js", "Human review"],
+    "evidence": {
+      "label": "Publication checks",
+      "url": "https://github.com/tafeemamair/campaigncrew-ai/commit/7fc91aaff040b1f49385b23118e976c344aeafdc"
+    }
+  },
+  {
+    "id": "replyguard-mvp",
+    "date": "2026-12-05",
+    "title": "Building a practical AI coach",
+    "project": "ReplyGuard AI",
+    "category": "AI applications",
+    "summary": "Committed an MVP that uses Gemini to help identify communication risks and suggest different ways to reply.",
+    "lesson": "Give people meaningful choices instead of automatically acting on their behalf.",
+    "tags": ["Gemini", "Next.js", "Communication"],
+    "evidence": {
+      "label": "Initial MVP commit",
+      "url": "https://github.com/tafeemamair/replyguard-ai/commit/20f0b9f8a793f1eb1e4c05d776b4fd43cc30058f"
+    }
+  },
+  {
+    "id": "portfolio-release",
+    "date": "2026-12-25",
+    "title": "Turning work into a public portfolio",
+    "project": "AI Engineering Portfolio",
+    "category": "Engineering",
+    "summary": "Released a multi-page portfolio presenting AI engineering work, project previews and professional credentials.",
+    "lesson": "An engineering portfolio is more valuable when it shows real artifacts and explains the work behind them.",
+    "tags": ["Next.js", "Portfolio", "Documentation"],
+    "evidence": {
+      "label": "Portfolio release commit",
+      "url": "https://github.com/tafeemamair/portfolio-website/commit/4ea2c5b95aafee69e56b7c0efde8e04994a5e641"
+    }
+  },
+  {
+    "id": "video-factory-core",
+    "date": "2026-12-27",
+    "title": "Opening up a rendering foundation",
+    "project": "AI Video Factory Core",
+    "category": "Engineering",
+    "summary": "Integrated a public, local-first Python and FFmpeg video-rendering toolkit and added Linux render-memory preflight support.",
+    "lesson": "Isolate reproducible foundations so others can use them without needing proprietary or client materials.",
+    "tags": ["Python", "FFmpeg", "Open source"],
+    "evidence": {
+      "label": "Linux preflight commit",
+      "url": "https://github.com/tafeemamair/ai-video-factory-core/commit/d56b67f5a6c9a34c7f3c22966e45aea34b541b5c"
+    }
+  }
+]
